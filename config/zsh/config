@@ -1,0 +1,5 @@
+PS1='%~/
+%(?..%F{red}%?%f )%# '
+
+
+PATH="$PATH:$HOME/.local/bin"

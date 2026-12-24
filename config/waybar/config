@@ -5,38 +5,40 @@
 
     "modules-left": ["custom/cow-desks"],
     "modules-center": ["custom/cow-title"],
-    "modules-right": ["custom/cow-language", "cpu", "memory", "cpu#loadavg", "clock", "tray"],
-
+    "modules-right": ["battery", "cpu", "memory", "cpu#loadavg", "clock", "tray"],
+    "battery": {
+        "format": " [BAT:{}%] ",
+    },
     "cpu": {
-        "format": "[CPU:{}]"
+        "format": " [CPU:{}] "
     },
     "memory": {
-        "format": "[MEM:{used}]"
+        "format": " [MEM:{used}] "
     },
     "cpu#loadavg": {
-        "format": "[AVG:{load}]"
+        "format": " [AVG:{load}] "
     },
     "custom/cow-desks": {
         "exec": "cowbar -w desks -o $WAYBAR_OUTPUT_NAME",
         "return-type": "json",
-        "format": "{}",
+        "format": " {} ",
         "tooltip": true
     },
     "custom/cow-title": {
         "exec": "cowbar -w title -o $WAYBAR_OUTPUT_NAME",
         "return-type": "json",
-        "format": "{}",
+        "format": " {} ",
         "tooltip": true,
         "max-length": 80
     },
     "custom/cow-language": {
         "exec": "cowbar -f language",
         "return-type": "json",
-        "format": "[KBD:{}]",
+        "format": " [KBD:{}] ",
         "tooltip": false
     },
     "clock": {
-        "format": "[{:%b %d %H:%M:%S}]",
+        "format": " [{:%b %d %H:%M:%S}] ",
         "tooltip-format": "{:%A, %B %d, %Y}",
         "interval": 1
     }

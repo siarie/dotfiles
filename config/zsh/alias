@@ -1,0 +1,5 @@
+# aliases
+
+## xbps aliases
+xi() { ${${EUID:#0}:+sudo} xbps-install "$@"; }
+xq() { ${${EUID:#0}:+sudo} xbps-query "$@"; }

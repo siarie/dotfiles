@@ -1,0 +1,5 @@
+type = process
+command = $HOME/.local/bin/channel
+depends-on = desktop
+restart = true
+logfile = $HOME/.local/var/log/channel.log

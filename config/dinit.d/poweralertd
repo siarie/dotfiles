@@ -2,3 +2,4 @@ type = process
 command = /usr/bin/poweralertd
 depends-on = dbus
 restart = true
+logfile = $HOME/.local/var/log/poweralertd.log
